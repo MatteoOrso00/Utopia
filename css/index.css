@@ -35,6 +35,9 @@
   --font-p-past: 400 1rem/1.6875rem "Lato", sans-serif;
   --font-p-future: 400 1rem/1.6875rem "Inter", sans-serif;
   --font-header:500 .6875rem/1.2 "inter", sans-serif;
+  --font-home-tagline: italic 400 1rem/1.4 "lato", sans-serif;
+  --font-home-question: 600 1.1rem/1.2 "Space Grotesk", sans-serif;
+  --font-home-label: 600 0.58125rem/1 "Inter", sans-serif;
 }
 
 a {
@@ -125,6 +128,20 @@ body{
      }
  }
 
+ .home-tagline{
+     font: var(--font-home-tagline);
+ }
+
+ .home-question {
+  font: var(--font-home-question);
+}
+
+.home-label {
+  font: var(--font-home-label);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
  .era-label{
      font:var(--font-header);
      text-transform: uppercase;
@@ -144,7 +161,7 @@ body{
      top: 50%;
      left: 50%;
      transform: translate(-50%, -50%);
-     padding: var(--size-lg);
+     padding:var(--size-md) var(--size-xl);
      text-align: center;
      border: 1px solid rgba(255, 255, 255, 0.45);
      background: linear-gradient(
@@ -156,6 +173,7 @@ body{
      & h1 {
      font: var(--font-brand);
      margin: 0;
+     letter-spacing: 0.075em;
  }
   }
 
