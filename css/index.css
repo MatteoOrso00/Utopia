@@ -23,6 +23,7 @@
 
   /* Radius */
   --radius-small: .1875rem;
+  --radius-pill:62.4375rem;
 
   /* Fonts */
   --font-brand: 500 4.625rem/4.375rem "Bodoni Moda", serif;
@@ -38,7 +39,43 @@
   --font-home-tagline: italic 400 1rem/1.4 "lato", sans-serif;
   --font-home-question: 600 1.1rem/1.2 "Space Grotesk", sans-serif;
   --font-home-label: 600 0.58125rem/1 "Inter", sans-serif;
+  --font-header-logo: 600 1.4375rem/1.375rem "Bodoni Moda", serif;
 }
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.page-past {
+  --font-h1: var(--font-h1-past);
+  --font-h2: var(--font-h2-past);
+  --font-p: var(--font-p-past); 
+  
+}
+
+.page-future {
+  --font-h1: var(--font-h1-future);
+  --font-h2: var(--font-h2-future);
+  --font-p: var(--font-p-future);
+}
+
+h1,
+.heading-h1 {
+  font: var(--font-h1);
+}
+
+h2 {
+  font: var(--font-h2);
+  
+}
+
+p { 
+     font: var(--font-p); 
+}
+
 
 a {
   color: inherit;
@@ -51,8 +88,7 @@ body{
 
 
 
-
-  /* Header */
+  /* Home */
 
 .header-home{
      display: flex;
@@ -81,6 +117,7 @@ body{
           text-align: right;
      }
 }
+
 
 .portal-dot {
   display: inline-block;
@@ -177,7 +214,7 @@ body{
  }
   }
 
-  .button-past, .button-future {
+  .button {
      display: inline-block;
      padding: var(--size-xxs) var(--size-sm);
      border: 1px solid;
@@ -187,3 +224,41 @@ body{
      display: flex;
      justify-content: space-between;
   }
+
+
+
+  /* Home pasado */
+
+.header{
+     display: flex;
+     justify-content: space-between;
+     padding: var(--size-xs);
+     align-items: center;
+       font: var(--font-header);
+}
+
+.nav-utopia{
+     display: flex;
+     gap: var(--size-sm);
+   
+}
+
+.era-switch{
+     display: flex;
+     align-items: center;
+}
+
+.era-active{
+     background-color: var(--color-past-bg);
+     border-radius: var(--radius-pill);
+}
+
+.era-option{
+     padding: var(--size-xxs);
+}
+
+.title-header{
+     font: var(--font-header-logo);
+}
+
+   
