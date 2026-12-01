@@ -1,6 +1,55 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Space+Grotesk:wght@300..700&display=swap');
 
 :root {
+
+ /* ========HOME======== */
+
+  /*  Typography */
+  --font-brand: 500 clamp(4.625rem//4.375rem) "Bodoni Moda", serif;
+  --font-brand-two: italic 400 clamp(1rem/1.4rem) "lato", sans-serif;
+  --font-home-question: 600 clamp(1.1rem/1.2rem) "Space Grotesk", sans-serif;
+  --font-era-past: 400 clamp(4.5rem/4.0625rem) "Cinzel", serif;
+  --font-era-future: 500 clamp(4.5rem/4.0625rem) "Space Grotesk", sans-serif;
+
+
+
+
+  /*  Colors */
+
+  /* Spacing */
+
+
+
+
+ /* ========PAST======== */
+
+  /*  Typography */
+  /*  Colors */
+  /* Spacing */
+
+
+
+
+ /* ========FUTURE======== */
+
+  /*  Typography */
+  --font-span-future: 500 clamp(.6687rem/.67rem) "inter",sans-serif;
+
+  /*  Colors */
+  /* Spacing */
+
+
+
+
+
+
+
+
+
+
+
+
+
   /* Colors */
   --color-white: #FFFFFF;
   --color-black: #111111;
@@ -12,23 +61,14 @@
   --color-purple: #6D28D9;
   --color-purple-light: #A855F7;
 
-  /* Sizes */
-  --size-xxs: .5rem;
-  --size-xs: .75rem;
-  --size-sm: 1rem;
-  --size-md: 1.5rem;
-  --size-lg: 2rem;
-  --size-xl: 4rem;
-  --size-block: 87.5rem;
+  /* Sizes  */
 
   /* Radius */
   --radius-small: .1875rem;
   --radius-pill:62.4375rem;
 
   /* Fonts */
-  --font-brand: 500 clamp(4.625rem/4.375rem) "Bodoni Moda", serif;
-  --font-era-past: 400 clamp(4.5rem/4.0625rem) "Cinzel", serif;
-  --font-era-future: 500 clamp(4.5rem/4.0625rem) "Space Grotesk", sans-serif;
+ 
   --font-h1-past: 500 clamp(6rem/5.625rem) "Cinzel", serif;
   --font-h1-future: 500 clamp(6rem/5.625rem) "Space Grotesk", sans-serif;
   --font-h2-past: 500 clamp(4.75rem/4.75rem) "Cinzel", serif;
@@ -39,8 +79,7 @@
   --font-p-future: 400 clamp(1rem/1.6875rem) "Inter", sans-serif;
   --font-span-past:400 clamp(.6875rem/1.2rem) "lato", sans-serif;
   --font-span-future:400 clamp(.6875rem/1.2rem) "inter", sans-serif;
-  --font-home-tagline: italic 400 clamp(1rem/1.4rem) "lato", sans-serif;
-  --font-home-question: 600 clamp(1.1rem/1.2rem) "Space Grotesk", sans-serif;
+  
   --font-home-label: 600 clamp(0.58125rem/1rem) "Inter", sans-serif;
   --font-header-logo: 600 clamp(1.4375rem/1.375rem) "Bodoni Moda", serif;
   --font-a-past: 500 clamp(.625rem/1rem) "lato", sans-serif;
