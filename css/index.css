@@ -5,16 +5,40 @@
  /* ========HOME======== */
 
   /*  Typography */
-  --font-brand: 500 clamp(4.625rem//4.375rem) "Bodoni Moda", serif;
-  --font-brand-two: italic 400 clamp(1rem/1.4rem) "lato", sans-serif;
-  --font-home-question: 600 clamp(1.1rem/1.2rem) "Space Grotesk", sans-serif;
-  --font-era-past: 400 clamp(4.5rem/4.0625rem) "Cinzel", serif;
-  --font-era-future: 500 clamp(4.5rem/4.0625rem) "Space Grotesk", sans-serif;
+
+  --font-brand: 500 clamp(2.5rem,5vw,4.625rem) "Bodoni Moda", serif;
+  --font-brand-two: italic 400 1rem/1.4 "lato", sans-serif;
+  --font-home-question: 600 1.1rem/1.2 "Space Grotesk", sans-serif;
+  --font-era-past: 400 clamp(2.5rem,5vw,4.5rem) "Cinzel", serif;
+  --font-era-future: 400 clamp(2.5rem,5vw,4.5rem) "Space Grotesk", sans-serif;
+  --font-span-home: 400 .5313rem "lato", sans-serif;
+
+
+ /* ========PAST======== */
+  --font-header-logo: 600 1.4375rem/0.95652 "Bodoni Moda", serif;
+  --font-span-past: 400 .75rem/1.33333 "lato",sans-serif;
+  --font-a-past: 400 .625rem/1.60 "lato" ,sans-serif;
+  --font-h1-past: 500 clamp(2.5rem,5vw,6rem) "Cinzel", serif;
+  --font-h2-past: 500 clamp(2rem,5vw,4.75rem) "Cinzel", serif;
+  --font-h3-past: 500 clamp(1.125rem,5vw,1.75rem),"Cinzel", serif;
+  --font-p-past:  400 1.125rem/1,77778 "lato" ,sans-serif;
+  --font-details-past: 500 1.0625rem  "lato",sans-serif;
+
+  
+
+ /* ========FUTURE======== */
+  --font-span-future: 400 .75rem/1.33333 "inter",sans-serif;
+  --font-a-future: 400 .625rem/1.60 "inter" ,sans-serif;
+  --font-h1-future: 500 clamp(2rem,5vw,6rem) "Space Grotesk", sans-serif;
+  --font-h2-future: 500 clamp(1.125rem,5vw,4.75rem) "Space Grotesk", sans-serif;
+  --font-h3-future: 500 clamp(1.125rem,5vw,1.75rem), "Space Grotesk", sans-serif;
+  --font-p-future:  400 1.125rem/1,77778 "inter" ,sans-serif;
+  --font-details-future: 500 1.0625rem  "inter" ,sans-serif;
 
 
 
+ /*  Colors */
 
-  /*  Colors */
 
   /* Spacing */
 
@@ -33,7 +57,7 @@
  /* ========FUTURE======== */
 
   /*  Typography */
-  --font-span-future: 500 clamp(.6687rem/.67rem) "inter",sans-serif;
+  --font-span-future: 500 clamp(.6687rem,vw,.67rem) "inter",sans-serif;
 
   /*  Colors */
   /* Spacing */
